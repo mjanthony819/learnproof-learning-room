@@ -179,7 +179,7 @@ function rail(){
   $('#rail').innerHTML='<p class="eyebrow small">'+esc(L().short||L().title.toUpperCase())+'</p>'+stages.map((n,i)=>{
     const ok=i<2||i===2&&complete('pre')||i===3&&complete('pre')||i===4&&complete('practice')||i===5&&complete('post');
     return `<button data-nav="${i}" ${ok?'':'disabled'} class="${active===i?'active':''}" ${active===i?'aria-current="step"':''}><b>${String(i).padStart(2,'0')}</b>${n}</button>`;
-  }).join('')+'<hr><button class="labnav '+(ss.view==='lab'?'active':'')+'" data-action="lab"><b>↗</b>Lab</button><button data-action="library"><b>⌂</b>Library</button><p class="small muted">From dense notes to<br>answers you can explain.</p>';
+  }).join('')+'<hr><button class="labnav '+(ss.view==='lab'?'active':'')+'" data-action="lab">Lab</button><button data-action="library">Library</button><p class="small muted">From dense notes to<br>answers you can explain.</p>';
 }
 function roomHome(){
   const l=L();
