@@ -281,7 +281,7 @@ function render(){
     const views={library,my:myLearning,about,access};
     $('#main').innerHTML=(views[S.view]||library)();
   }
-  $('#listen-btn').textContent=speech.active?'■ Stop':'▶ Listen';
+  $('#listen-btn').textContent=speech.active?'Stop reading':'Listen';
   $('#listen-btn').setAttribute('aria-pressed',speech.active?'true':'false');
   persist();
 }
